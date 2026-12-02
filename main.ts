@@ -120,10 +120,6 @@ if(a.status==='contradiction'&&b.status==='contradiction')return{status:'contrad
 let n=false;
 if(a.status==='contradiction'){g.set(b.g);n=true;}
 else if(b.status==='contradiction'){g.set(a.g);n=true;}
-else{
-for(let i=0;i<g.length;i++)if(g[i]===U&&a.g[i]!==U&&a.g[i]===b.g[i]){g[i]=a.g[i];n=true;}
-if(n){r=P(p,g,B-w);w+=r.work;if(r.status!=='stuck')return{status:r.status,work:w};}
-}
 if(n)m=true;
 }
 }
